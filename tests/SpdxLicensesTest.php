@@ -308,6 +308,9 @@ class SpdxLicensesTest extends TestCase
             ['MIT WITH'],
             ['MIT OR'],
             ['MIT AND'],
+            ["MIT\n"],
+            ["NONE\n"],
+            ["MIT OR Apache-2.0\n"],
         ];
     }
 
