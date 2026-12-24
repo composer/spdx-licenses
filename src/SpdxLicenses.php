@@ -338,7 +338,7 @@ class SpdxLicenses
     (?<license_expression>(?&compound_expression) | (?&simple_expression))
 ) # end of define
 
-^(NONE | NOASSERTION | (?&license_expression))$
+^(NONE | NOASSERTION | (?&license_expression))\z
 }xi
 REGEX;
 
